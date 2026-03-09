@@ -1,0 +1,50 @@
+{
+  "name": "dev-motion",
+  "version": "1.0.0",
+  "description": "Modern JavaScript animation library for web, React and Next.js",
+  "type": "module",
+  "main": "dist/dev-motion.js",
+  "module": "dist/dev-motion.js",
+  "exports": {
+    ".": "./dist/dev-motion.js",
+    "./react": "./react/useMotion.js"
+  },
+  "files": [
+    "dist",
+    "react"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "minify": "terser dist/dev-motion.js -o dist/dev-motion.min.js -c -m",
+    "prepare": "npm run build",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "animation",
+    "javascript",
+    "gsap-alternative",
+    "scroll-animation",
+    "web-animation",
+    "react-animation",
+    "nextjs-animation"
+  ],
+  "author": "Wafi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wafi05/dev-motion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wafi05/dev-motion/issues"
+  },
+  "homepage": "https://github.com/wafi05/dev-motion",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.59.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
